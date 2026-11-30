@@ -4,7 +4,7 @@ Daily download counts for watched npm packages, fetched daily at 16:10 UTC (00:1
 Days roll over at midnight Beijing time (UTC+8); npm per-day counts are UTC-day buckets, so the "today" row may stay 0 until the UTC day starts.
 Download cells show `npm/npmmirror` — official registry.npmjs.org on the left, China mirror registry.npmmirror.com (taobao source) on the right; `—` means that source has no data. Charts, Avg/day, Peak, Trend and Est. real use npm counts only.
 
-_Last updated: 2026-11-30 13:25 UTC_
+_Last updated: 2026-11-30 21:52 UTC_
 
 ## Watched packages
 
@@ -22,25 +22,92 @@ _Last updated: 2026-11-30 13:25 UTC_
 - `pi-control-surfbird-for-kitesurf`
 - `awesome-skill-market`
 
-## 2026-11 — month to date
+## 2026-12 — month to date
 
 | Package | Total | Est. real | Avg/day | Peak | Today | Trend |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| `dsh-loop-recover` | 2,036/191 | 1,586 | 67.9 | 329 · 11-05 | 0/3 | ▂▂▁▃█▃▂▂▁▂▂▂▆▂▂▂▂▂▂▂▂▂▁▂▂▂▂▂▂▁ |
-| `dsh-rss-news-daily` | 5,007/648 | 2,457 | 166.9 | 403 · 11-09 | 0/11 | ▂▅█▅█▂▂▅█▂▂▆▆▆▂▅▆▆▃▂▂▂▂▂▂▂▃█▂▁ |
-| `dsh-rss-news-flash-kuaixun` | 876/56 | 297 | 29.2 | 347 · 11-18 | 0/4 | ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▇█▂▁▁▁▁▁▁▁▁▁▁▁ |
-| `dsh-rss-news-browser-fetch` | 1,221/70 | 337 | 40.7 | 370 · 11-18 | 0/0 | ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▇█▂▁▁▁▁▁▁▁▁█▁▁ |
-| `opencode-loop-recover` | 1,973/83 | 1,673 | 65.8 | 279 · 11-21 | 0/0 | ▄▃▇▂▁▁▂▁▁▁▁▂▂▂▆▃▅▅▄▄█▃▁▁▁▁▁▁▁▁ |
-| `oc-market-quail-zephyr-72a0` | 1,589/80 | 432 | 53.0 | 505 · 11-12 | 0/0 | ▁▇▁▆▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁ |
-| `awesome-opencode-market` | 670/35 | 240 | 22.3 | 280 · 11-04 | 0/0 | ▁▁▁█▁▁▁▁▁▁▁▅▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁ |
-| `surfbird` | 833/43 | 266 | 27.8 | 412 · 11-14 | 0/0 | ▁▁▁▁▁▁▁▁▁▁▁▁▆█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁ |
-| `surfbird-mcp` | 900/41 | 324 | 30.0 | 408 · 11-14 | 0/0 | ▁▁▁▁▁▁▁▁▁▁▁▁▆█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁ |
-| `dsh-control-surfbird-for-kitesurf` | 1,724/99 | 524 | 57.5 | 1,209 · 11-15 | 0/0 | ▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁ |
-| `opencode-control-surfbird-for-kitesurf` | 1,013/47 | 263 | 33.8 | 387 · 11-16 | 0/1 | ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▇█▄▁▁▁▁▁▁▁▁▁▁▁▁▁ |
-| `pi-control-surfbird-for-kitesurf` | 499/77 | 117 | 16.6 | 238 · 11-16 | 0/0 | ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▅▁▁▁▁▁▁▁▁▁▁▁▁▁ |
-| `awesome-skill-market` | 1,602/125 | 360 | 53.4 | 642 · 11-23 | 0/0 | ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▅▅▁▂▁▁▁ |
+| `dsh-loop-recover` | 0/0 | 0 | 0.0 | 0 ·  | 0/0 | ▁ |
+| `dsh-rss-news-daily` | 0/0 | 0 | 0.0 | 0 ·  | 0/0 | ▁ |
+| `dsh-rss-news-flash-kuaixun` | 0/0 | 0 | 0.0 | 0 ·  | 0/0 | ▁ |
+| `dsh-rss-news-browser-fetch` | 0/0 | 0 | 0.0 | 0 ·  | 0/0 | ▁ |
+| `opencode-loop-recover` | 0/0 | 0 | 0.0 | 0 ·  | 0/0 | ▁ |
+| `oc-market-quail-zephyr-72a0` | 0/0 | 0 | 0.0 | 0 ·  | 0/0 | ▁ |
+| `awesome-opencode-market` | 0/0 | 0 | 0.0 | 0 ·  | 0/0 | ▁ |
+| `surfbird` | 0/0 | 0 | 0.0 | 0 ·  | 0/0 | ▁ |
+| `surfbird-mcp` | 0/0 | 0 | 0.0 | 0 ·  | 0/0 | ▁ |
+| `dsh-control-surfbird-for-kitesurf` | 0/0 | 0 | 0.0 | 0 ·  | 0/0 | ▁ |
+| `opencode-control-surfbird-for-kitesurf` | 0/0 | 0 | 0.0 | 0 ·  | 0/0 | ▁ |
+| `pi-control-surfbird-for-kitesurf` | 0/0 | 0 | 0.0 | 0 ·  | 0/0 | ▁ |
+| `awesome-skill-market` | 0/0 | 0 | 0.0 | 0 ·  | 0/0 | ▁ |
 
 > `Est. real` subtracts ~150 automated downloads per version published that day — every `npm publish` triggers a scanner/mirror fetch wave. It's an upper bound on organic installs (ambient crawlers and CI can't be separated).
+
+```mermaid
+%%{init: {'xyChart': {'width': 960, 'height': 320}}}%%
+xychart-beta
+    title "Daily downloads - 2026-12"
+    x-axis ["1"]
+    y-axis "downloads" 0 --> 1
+    line "dsh-loop-recover" [0]
+    line "dsh-rss-news-daily" [0]
+    line "dsh-rss-news-flash-kuaixun" [0]
+    line "dsh-rss-news-browser-fetch" [0]
+    line "opencode-loop-recover" [0]
+    line "oc-market-quail-zephyr-72a0" [0]
+    line "awesome-opencode-market" [0]
+    line "surfbird" [0]
+    line "surfbird-mcp" [0]
+    line "dsh-control-surfbird-for-kitesurf" [0]
+    line "opencode-control-surfbird-for-kitesurf" [0]
+    line "pi-control-surfbird-for-kitesurf" [0]
+    line "awesome-skill-market" [0]
+```
+
+### Daily — 2026-12
+
+| Package | **2026-12-01** |
+| --- | ---: |
+| `dsh-loop-recover` | 0/0 |
+| `dsh-rss-news-daily` | 0/0 |
+| `dsh-rss-news-flash-kuaixun` | 0/0 |
+| `dsh-rss-news-browser-fetch` | 0/0 |
+| `opencode-loop-recover` | 0/0 |
+| `oc-market-quail-zephyr-72a0` | 0/0 |
+| `awesome-opencode-market` | 0/0 |
+| `surfbird` | 0/0 |
+| `surfbird-mcp` | 0/0 |
+| `dsh-control-surfbird-for-kitesurf` | 0/0 |
+| `opencode-control-surfbird-for-kitesurf` | 0/0 |
+| `pi-control-surfbird-for-kitesurf` | 0/0 |
+| `awesome-skill-market` | 0/0 |
+| **Total** | 0/0 |
+| Est. real | 0 |
+
+## Docker Hub pulls
+
+| Image | All-time pulls | 2026-12 est. | Today | Trend |
+| --- | ---: | ---: | ---: | ---: |
+| `terry2010/surfbird` | 1,537 | 29 | 29 | █ |
+
+> Docker Hub only exposes a cumulative `pull_count` — daily figures are diffs between once-a-day snapshots, so they lag ~1 day. `≈` marks days inside a missed-run gap or a new repo’s pre-tracking baseline (delta spread evenly). Same bot-wave caveat as npm: new tags get pulled by image scanners.
+
+### Daily pulls — 2026-12
+
+| Image | **2026-12-01** |
+| --- | ---: |
+| `terry2010/surfbird` | 29 |
+| **Total** | 29 |
+
+## Monthly history
+
+| Month | `dsh-loop-recover` | `dsh-rss-news-daily` | `dsh-rss-news-flash-kuaixun` | `dsh-rss-news-browser-fetch` | `opencode-loop-recover` | `oc-market-quail-zephyr-72a0` | `awesome-opencode-market` | `surfbird` | `surfbird-mcp` | `dsh-control-surfbird-for-kitesurf` | `opencode-control-surfbird-for-kitesurf` | `pi-control-surfbird-for-kitesurf` | `awesome-skill-market` | Grand total | Est. real |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 2026-10 | 1,453/117 | 2,214/119 | 0/0 | 0/0 | 767/33 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 4,434/269 | 487 |
+| 2026-11 | 2,036/191 | 5,007/648 | 876/56 | 1,221/70 | 1,973/83 | 1,589/80 | 670/35 | 833/43 | 900/41 | 1,724/99 | 1,013/47 | 499/77 | 1,602/125 | 19,943/1,595 | 8,876 |
+| 2026-12 (MTD) | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0 |
+
+<details>
+<summary>Daily downloads — 2026-11</summary>
 
 ```mermaid
 %%{init: {'xyChart': {'width': 960, 'height': 320}}}%%
@@ -63,9 +130,7 @@ xychart-beta
     line "awesome-skill-market" [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 642, 392, 377, 52, 90, 29, 20, 0]
 ```
 
-### Daily — 2026-11
-
-| Package | **2026-11-30** | 2026-11-29 | 2026-11-28 | 2026-11-27 | 2026-11-26 | 2026-11-25 | 2026-11-24 | 2026-11-23 | 2026-11-22 | 2026-11-21 | 2026-11-20 | 2026-11-19 | 2026-11-18 | 2026-11-17 | 2026-11-16 | 2026-11-15 | 2026-11-14 | 2026-11-13 | 2026-11-12 | 2026-11-11 | 2026-11-10 | 2026-11-09 | 2026-11-08 | 2026-11-07 | 2026-11-06 | 2026-11-05 | 2026-11-04 | 2026-11-03 | 2026-11-02 | 2026-11-01 |
+| Package | 2026-11-30 | 2026-11-29 | 2026-11-28 | 2026-11-27 | 2026-11-26 | 2026-11-25 | 2026-11-24 | 2026-11-23 | 2026-11-22 | 2026-11-21 | 2026-11-20 | 2026-11-19 | 2026-11-18 | 2026-11-17 | 2026-11-16 | 2026-11-15 | 2026-11-14 | 2026-11-13 | 2026-11-12 | 2026-11-11 | 2026-11-10 | 2026-11-09 | 2026-11-08 | 2026-11-07 | 2026-11-06 | 2026-11-05 | 2026-11-04 | 2026-11-03 | 2026-11-02 | 2026-11-01 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | `dsh-loop-recover` | 0/3 | 47/6 | 57/4 | 52/7 | 46/4 | 45/2 | 72/3 | 39/3 | 63/2 | 51/4 | 53/2 | 48/3 | 46/3 | 69/9 | 59/8 | 53/6 | 67/15 | 214/15 | 66/4 | 54/8 | 42/4 | 27/2 | 56/5 | 66/16 | 88/28 | 329/10 | 99/4 | 39/1 | 46/9 | 43/1 |
 | `dsh-rss-news-daily` | 0/11 | 89/42 | 370/23 | 120/4 | 64/9 | 80/5 | 87/4 | 52/6 | 71/35 | 91/1 | 96/33 | 113/47 | 257/31 | 266/32 | 212/76 | 84/9 | 271/26 | 258/42 | 283/20 | 91/6 | 70/11 | 403/18 | 224/20 | 61/28 | 70/17 | 361/16 | 237/15 | 359/37 | 209/4 | 58/20 |
@@ -83,27 +148,14 @@ xychart-beta
 | **Total** | 0/19 | 314/59 | 858/50 | 492/19 | 261/28 | 603/35 | 666/87 | 811/10 | 313/48 | 509/8 | 392/47 | 496/78 | 1,318/117 | 1,597/68 | 1,093/166 | 1,913/141 | 1,227/112 | 1,120/72 | 1,061/55 | 170/16 | 134/16 | 484/20 | 315/25 | 211/44 | 197/54 | 765/33 | 1,033/49 | 648/49 | 736/34 | 206/36 |
 | Est. real | 0 | 314 | 258 | 492 | 261 | 303 | 366 | 169 | 313 | 509 | 392 | 496 | 568 | 440 | 405 | 413 | 477 | 277 | 311 | 170 | 134 | 184 | 165 | 211 | 197 | 165 | 303 | 198 | 179 | 206 |
 
-## Docker Hub pulls
+#### Docker Hub pulls
 
-| Image | All-time pulls | 2026-11 est. | Today | Trend |
-| --- | ---: | ---: | ---: | ---: |
-| `terry2010/surfbird` | 1,508 | 1,508 | 58 | ▁▁▁▁▁▁▁▁▁▁▁▁██▂▁▁▁▁▆▁▂▁▁▄▁▂▇▂▂ |
-
-> Docker Hub only exposes a cumulative `pull_count` — daily figures are diffs between once-a-day snapshots, so they lag ~1 day. `≈` marks days inside a missed-run gap or a new repo’s pre-tracking baseline (delta spread evenly). Same bot-wave caveat as npm: new tags get pulled by image scanners.
-
-### Daily pulls — 2026-11
-
-| Image | **2026-11-30** | 2026-11-29 | 2026-11-28 | 2026-11-27 | 2026-11-26 | 2026-11-25 | 2026-11-24 | 2026-11-23 | 2026-11-22 | 2026-11-21 | 2026-11-20 | 2026-11-19 | 2026-11-18 | 2026-11-17 | 2026-11-16 | 2026-11-15 | 2026-11-14 | 2026-11-13 | 2026-11-12 | 2026-11-11 | 2026-11-10 | 2026-11-09 | 2026-11-08 | 2026-11-07 | 2026-11-06 | 2026-11-05 | 2026-11-04 | 2026-11-03 | 2026-11-02 | 2026-11-01 |
+| Image | 2026-11-30 | 2026-11-29 | 2026-11-28 | 2026-11-27 | 2026-11-26 | 2026-11-25 | 2026-11-24 | 2026-11-23 | 2026-11-22 | 2026-11-21 | 2026-11-20 | 2026-11-19 | 2026-11-18 | 2026-11-17 | 2026-11-16 | 2026-11-15 | 2026-11-14 | 2026-11-13 | 2026-11-12 | 2026-11-11 | 2026-11-10 | 2026-11-09 | 2026-11-08 | 2026-11-07 | 2026-11-06 | 2026-11-05 | 2026-11-04 | 2026-11-03 | 2026-11-02 | 2026-11-01 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | `terry2010/surfbird` | 58 | 57 | 236 | 39 | 16 | 128 | 20 | 14 | 49 | 16 | 183 | 1 | 4 | 12 | 29 | 67 | ≈289 | ≈290 | — | — | — | — | — | — | — | — | — | — | — | — |
 | **Total** | 58 | 57 | 236 | 39 | 16 | 128 | 20 | 14 | 49 | 16 | 183 | 1 | 4 | 12 | 29 | 67 | 289 | 290 | — | — | — | — | — | — | — | — | — | — | — | — |
 
-## Monthly history
-
-| Month | `dsh-loop-recover` | `dsh-rss-news-daily` | `dsh-rss-news-flash-kuaixun` | `dsh-rss-news-browser-fetch` | `opencode-loop-recover` | `oc-market-quail-zephyr-72a0` | `awesome-opencode-market` | `surfbird` | `surfbird-mcp` | `dsh-control-surfbird-for-kitesurf` | `opencode-control-surfbird-for-kitesurf` | `pi-control-surfbird-for-kitesurf` | `awesome-skill-market` | Grand total | Est. real |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2026-10 | 1,453/117 | 2,214/119 | 0/0 | 0/0 | 767/33 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 4,434/269 | 487 |
-| 2026-11 (MTD) | 2,036/191 | 5,007/648 | 876/56 | 1,221/70 | 1,973/83 | 1,589/80 | 670/35 | 833/43 | 900/41 | 1,724/99 | 1,013/47 | 499/77 | 1,602/125 | 19,943/1,595 | 8,876 |
+</details>
 
 <details>
 <summary>Daily downloads — 2026-10</summary>
