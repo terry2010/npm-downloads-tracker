@@ -54,6 +54,7 @@ const BOT_PER_PUBLISH = 150;
 
 const nf = new Intl.NumberFormat('en-US');
 const BARS = '▁▂▃▄▅▆▇█';
+const DAY_MS = 86400000;
 
 function lastDayOf(ym) {
   const [y, m] = ym.split('-').map(Number);
@@ -63,12 +64,19 @@ function lastDayOf(ym) {
 function daysOf(ym, end) {
   const last = !end || end > lastDayOf(ym) ? lastDayOf(ym) : end;
   const days = [];
-  for (let t = Date.parse(`${ym}-01T00:00:00Z`); ; t += 86400000) {
+  for (let t = Date.parse(`${ym}-01T00:00:00Z`); ; t += DAY_MS) {
     const d = new Date(t).toISOString().slice(0, 10);
     if (d > last) break;
     days.push(d);
   }
   return days;
+}
+
+function rollingDays(end, count) {
+  const endMs = Date.parse(`${end}T00:00:00Z`);
+  return Array.from({ length: count }, (_, i) =>
+    new Date(endMs - (count - 1 - i) * DAY_MS).toISOString().slice(0, 10)
+  );
 }
 
 function sparkline(values) {
@@ -229,7 +237,6 @@ async function fetchDockerRepo(image) {
   };
 }
 
-const DAY_MS = 86400000;
 // Only spread a first-snapshot baseline when the repo is younger than this —
 // for old repos the lifetime pulls can't be attributed to any day.
 const BASELINE_SPREAD_MAX_DAYS = 62;
@@ -360,7 +367,7 @@ function niceCeil(v) {
   return (n <= 1 ? 1 : n <= 2 ? 2 : n <= 5 ? 5 : 10) * p;
 }
 
-function renderMermaid(file, days) {
+function renderMermaid(file, days, label = file.month) {
   const series = [];
   PACKAGES.forEach((pkg) => {
     const map = file?.packages?.[pkg];
@@ -370,7 +377,10 @@ function renderMermaid(file, days) {
   if (!series.length) return null;
 
   const maxV = niceCeil(Math.max(0, ...series.flatMap((s) => s.vals)));
-  const xLabels = days.map((d) => `"${Number(d.slice(8))}"`).join(', ');
+  const crossesMonths = new Set(days.map((d) => d.slice(0, 7))).size > 1;
+  const xLabels = days
+    .map((d) => `"${crossesMonths ? d.slice(5) : Number(d.slice(8))}"`)
+    .join(', ');
   const lines = series.map(
     (s) => `    line "${s.name}" [${s.vals.join(', ')}]`
   );
@@ -379,7 +389,7 @@ function renderMermaid(file, days) {
     '```mermaid',
     "%%{init: {'xyChart': {'width': 960, 'height': 320}}}%%",
     'xychart-beta',
-    `    title "Daily downloads - ${file.month}"`,
+    `    title "Daily downloads - ${label}"`,
     `    x-axis [${xLabels}]`,
     `    y-axis "downloads" 0 --> ${maxV}`,
     ...lines,
@@ -583,6 +593,7 @@ L.push(
   'Daily download counts for watched npm packages, fetched daily at 16:10 UTC (00:10 Beijing time) by GitHub Actions.',
   'Days roll over at midnight Beijing time (UTC+8); npm per-day counts are UTC-day buckets, so the "today" row may stay 0 until the UTC day starts.',
   'Download cells show `npm/npmmirror` — official registry.npmjs.org on the left, China mirror registry.npmmirror.com (taobao source) on the right; `—` means that source has no data. Charts, Avg/day, Peak, Trend and Est. real use npm counts only.',
+  'The main view is a rolling 30-day window across month boundaries; month-to-date and earlier months remain in Monthly history below.',
   ''
 );
 
@@ -596,16 +607,40 @@ L.push('## Watched packages', '');
 for (const p of PACKAGES) L.push(`- \`${p}\``);
 L.push('');
 
+const RECENT_DAYS = 30;
+const recentDays = rollingDays(today, RECENT_DAYS);
+const mergedPackages = {};
+const mergedMirror = {};
+for (const m of allMonths) {
+  for (const [pkg, map] of Object.entries(m.packages ?? {})) {
+    Object.assign((mergedPackages[pkg] ??= {}), map);
+  }
+  for (const [pkg, map] of Object.entries(m.mirror ?? {})) {
+    Object.assign((mergedMirror[pkg] ??= {}), map);
+  }
+}
+const rolling = {
+  month: `last ${RECENT_DAYS} days`,
+  packages: mergedPackages,
+  mirror: mergedMirror,
+  errors: {},
+};
+
 const cur = allMonths.find((m) => m.month === currentYm);
 if (!cur) {
-  L.push(`## ${currentYm}`, '', 'No data yet — run `npm run update`.', '');
+  L.push(
+    `## Last ${RECENT_DAYS} days`,
+    '',
+    'No data yet — run `npm run update`.',
+    ''
+  );
 } else {
-  const days = daysOf(currentYm, today);
-  L.push(`## ${currentYm} — month to date`, '');
+  const days = recentDays;
+  L.push(`## Last ${RECENT_DAYS} days`, '');
 
   const sumHeaders = [
     'Package',
-    'Total',
+    `${RECENT_DAYS}d total`,
     'Est. real',
     'Avg/day',
     'Peak',
@@ -614,17 +649,17 @@ if (!cur) {
   ];
   const sumRows = [];
   for (const pkg of PACKAGES) {
-    const map = cur.packages?.[pkg];
-    const nBad = !map || cur.errors?.[pkg];
-    const mmap = cur.mirror?.[pkg];
+    const map = rolling.packages?.[pkg];
+    const nBad = !map;
+    const mmap = rolling.mirror?.[pkg];
     const name = `\`${pkg}\``;
-    if (nBad && !mirrorKnown(cur, pkg)) {
+    if (nBad && !mirrorKnown(rolling, pkg)) {
       sumRows.push([name, '—', '—', '—', '—', '—', '—']);
       continue;
     }
     const vals = nBad ? null : days.map((d) => map[d] ?? 0);
     const mVals =
-      mirrorKnown(cur, pkg) && !mirrorBad(cur, pkg)
+      mirrorKnown(rolling, pkg) && !mirrorBad(rolling, pkg)
         ? days.map((d) => mmap[d] ?? 0)
         : null;
     const total = vals ? vals.reduce((a, b) => a + b, 0) : null;
@@ -643,7 +678,7 @@ if (!cur) {
     sumRows.push([
       name,
       dual(
-        cur,
+        rolling,
         pkg,
         total === null ? null : fmt(total),
         mTotal === null ? null : fmt(mTotal)
@@ -652,7 +687,7 @@ if (!cur) {
       total === null ? '—' : (total / days.length).toFixed(1),
       total === null ? '—' : `${fmt(peak)} · ${peakDay.slice(5)}`,
       dual(
-        cur,
+        rolling,
         pkg,
         vals ? fmt(vals[vals.length - 1] ?? 0) : null,
         mVals ? fmt(mVals[mVals.length - 1] ?? 0) : null
@@ -675,10 +710,15 @@ if (!cur) {
     ''
   );
 
-  const mm = renderMermaid(cur, days);
+  const mm = renderMermaid(rolling, days, `last ${RECENT_DAYS} days`);
   if (mm) L.push(mm, '');
 
-  L.push(`### Daily — ${currentYm}`, '', ...dailyTable(cur, days, true), '');
+  L.push(
+    `### Daily — last ${RECENT_DAYS} days`,
+    '',
+    ...dailyTable(rolling, days, true),
+    ''
+  );
 
   if (DOCKER_IMAGES.length) {
     L.push('## Docker Hub pulls', '');
@@ -693,19 +733,19 @@ if (!cur) {
         continue;
       }
       const vals = days.map((d) => deltas.get(d)?.v ?? 0);
-      const mtd = vals.reduce((a, b) => a + b, 0);
+      const windowTotal = vals.reduce((a, b) => a + b, 0);
       const tv = deltas.get(today);
       imRows.push([
         name,
         fmt(series[dates[dates.length - 1]]),
-        dates.length > 1 ? fmt(mtd) : '—',
+        dates.length > 1 ? fmt(windowTotal) : '—',
         tv ? (tv.approx ? '≈' : '') + fmt(tv.v) : '—',
         sparkline(vals),
       ]);
     }
     L.push(
       ...mdTable(
-        ['Image', 'All-time pulls', `${currentYm} est.`, 'Today', 'Trend'],
+        ['Image', 'All-time pulls', `${RECENT_DAYS}d est.`, 'Today', 'Trend'],
         imRows
       ),
       ''
@@ -715,9 +755,9 @@ if (!cur) {
       ''
     );
     L.push(
-      `### Daily pulls — ${currentYm}`,
+      `### Daily pulls — last ${RECENT_DAYS} days`,
       '',
-      ...dockerDailyTable(cur, days),
+      ...dockerDailyTable(rolling, days),
       ''
     );
   }

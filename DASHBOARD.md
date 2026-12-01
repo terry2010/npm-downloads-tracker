@@ -3,6 +3,7 @@
 Daily download counts for watched npm packages, fetched daily at 16:10 UTC (00:10 Beijing time) by GitHub Actions.
 Days roll over at midnight Beijing time (UTC+8); npm per-day counts are UTC-day buckets, so the "today" row may stay 0 until the UTC day starts.
 Download cells show `npm/npmmirror` — official registry.npmjs.org on the left, China mirror registry.npmmirror.com (taobao source) on the right; `—` means that source has no data. Charts, Avg/day, Peak, Trend and Est. real use npm counts only.
+The main view is a rolling 30-day window across month boundaries; month-to-date and earlier months remain in Monthly history below.
 
 _Last updated: 2026-12-01 08:09 UTC_
 
@@ -22,81 +23,81 @@ _Last updated: 2026-12-01 08:09 UTC_
 - `pi-control-surfbird-for-kitesurf`
 - `awesome-skill-market`
 
-## 2026-12 — month to date
+## Last 30 days
 
-| Package | Total | Est. real | Avg/day | Peak | Today | Trend |
+| Package | 30d total | Est. real | Avg/day | Peak | Today | Trend |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| `dsh-loop-recover` | 0/0 | 0 | 0.0 | 0 ·  | 0/0 | ▁ |
-| `dsh-rss-news-daily` | 0/3 | 0 | 0.0 | 0 ·  | 0/3 | ▁ |
-| `dsh-rss-news-flash-kuaixun` | 0/1 | 0 | 0.0 | 0 ·  | 0/1 | ▁ |
-| `dsh-rss-news-browser-fetch` | 0/0 | 0 | 0.0 | 0 ·  | 0/0 | ▁ |
-| `opencode-loop-recover` | 0/0 | 0 | 0.0 | 0 ·  | 0/0 | ▁ |
-| `oc-market-quail-zephyr-72a0` | 0/0 | 0 | 0.0 | 0 ·  | 0/0 | ▁ |
-| `awesome-opencode-market` | 0/0 | 0 | 0.0 | 0 ·  | 0/0 | ▁ |
-| `surfbird` | 0/0 | 0 | 0.0 | 0 ·  | 0/0 | ▁ |
-| `surfbird-mcp` | 0/0 | 0 | 0.0 | 0 ·  | 0/0 | ▁ |
-| `dsh-control-surfbird-for-kitesurf` | 0/0 | 0 | 0.0 | 0 ·  | 0/0 | ▁ |
-| `opencode-control-surfbird-for-kitesurf` | 0/0 | 0 | 0.0 | 0 ·  | 0/0 | ▁ |
-| `pi-control-surfbird-for-kitesurf` | 0/0 | 0 | 0.0 | 0 ·  | 0/0 | ▁ |
-| `awesome-skill-market` | 0/0 | 0 | 0.0 | 0 ·  | 0/0 | ▁ |
+| `dsh-loop-recover` | 1,993/190 | 1,543 | 66.4 | 329 · 11-05 | 0/0 | ▂▁▃█▃▂▂▁▂▂▂▆▂▂▂▂▂▂▂▂▂▁▂▂▂▂▂▂▁▁ |
+| `dsh-rss-news-daily` | 4,949/631 | 2,399 | 165.0 | 403 · 11-09 | 0/3 | ▅█▅█▂▂▅█▂▂▆▆▆▂▅▆▆▃▂▂▂▂▂▂▂▃█▂▁▁ |
+| `dsh-rss-news-flash-kuaixun` | 876/57 | 297 | 29.2 | 347 · 11-18 | 0/1 | ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▇█▂▁▁▁▁▁▁▁▁▁▁▁▁ |
+| `dsh-rss-news-browser-fetch` | 1,221/70 | 337 | 40.7 | 370 · 11-18 | 0/0 | ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▇█▂▁▁▁▁▁▁▁▁█▁▁▁ |
+| `opencode-loop-recover` | 1,868/68 | 1,568 | 62.3 | 279 · 11-21 | 0/0 | ▃▇▂▁▁▂▁▁▁▁▂▂▂▆▃▅▅▄▄█▃▁▁▁▁▁▁▁▁▁ |
+| `oc-market-quail-zephyr-72a0` | 1,589/80 | 432 | 53.0 | 505 · 11-12 | 0/0 | ▇▁▆▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁ |
+| `awesome-opencode-market` | 670/35 | 240 | 22.3 | 280 · 11-04 | 0/0 | ▁▁█▁▁▁▁▁▁▁▅▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁ |
+| `surfbird` | 833/43 | 266 | 27.8 | 412 · 11-14 | 0/0 | ▁▁▁▁▁▁▁▁▁▁▁▆█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁ |
+| `surfbird-mcp` | 900/41 | 324 | 30.0 | 408 · 11-14 | 0/0 | ▁▁▁▁▁▁▁▁▁▁▁▆█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁ |
+| `dsh-control-surfbird-for-kitesurf` | 1,724/99 | 524 | 57.5 | 1,209 · 11-15 | 0/0 | ▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁ |
+| `opencode-control-surfbird-for-kitesurf` | 1,013/47 | 263 | 33.8 | 387 · 11-16 | 0/0 | ▁▁▁▁▁▁▁▁▁▁▁▁▁▇█▄▁▁▁▁▁▁▁▁▁▁▁▁▁▁ |
+| `pi-control-surfbird-for-kitesurf` | 499/77 | 117 | 16.6 | 238 · 11-16 | 0/0 | ▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▅▁▁▁▁▁▁▁▁▁▁▁▁▁▁ |
+| `awesome-skill-market` | 1,602/125 | 360 | 53.4 | 642 · 11-23 | 0/0 | ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▅▅▁▂▁▁▁▁ |
 
 > `Est. real` subtracts ~150 automated downloads per version published that day — every `npm publish` triggers a scanner/mirror fetch wave. It's an upper bound on organic installs (ambient crawlers and CI can't be separated).
 
 ```mermaid
 %%{init: {'xyChart': {'width': 960, 'height': 320}}}%%
 xychart-beta
-    title "Daily downloads - 2026-12"
-    x-axis ["1"]
-    y-axis "downloads" 0 --> 1
-    line "dsh-loop-recover" [0]
-    line "dsh-rss-news-daily" [0]
-    line "dsh-rss-news-flash-kuaixun" [0]
-    line "dsh-rss-news-browser-fetch" [0]
-    line "opencode-loop-recover" [0]
-    line "oc-market-quail-zephyr-72a0" [0]
-    line "awesome-opencode-market" [0]
-    line "surfbird" [0]
-    line "surfbird-mcp" [0]
-    line "dsh-control-surfbird-for-kitesurf" [0]
-    line "opencode-control-surfbird-for-kitesurf" [0]
-    line "pi-control-surfbird-for-kitesurf" [0]
-    line "awesome-skill-market" [0]
+    title "Daily downloads - last 30 days"
+    x-axis ["11-02", "11-03", "11-04", "11-05", "11-06", "11-07", "11-08", "11-09", "11-10", "11-11", "11-12", "11-13", "11-14", "11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01"]
+    y-axis "downloads" 0 --> 2000
+    line "dsh-loop-recover" [46, 39, 99, 329, 88, 66, 56, 27, 42, 54, 66, 214, 67, 53, 59, 69, 46, 48, 53, 51, 63, 39, 72, 45, 46, 52, 57, 47, 0, 0]
+    line "dsh-rss-news-daily" [209, 359, 237, 361, 70, 61, 224, 403, 70, 91, 283, 258, 271, 84, 212, 266, 257, 113, 96, 91, 71, 52, 87, 80, 64, 120, 370, 89, 0, 0]
+    line "dsh-rss-news-flash-kuaixun" [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 279, 347, 50, 21, 19, 9, 11, 24, 24, 14, 36, 12, 30, 0, 0]
+    line "dsh-rss-news-browser-fetch" [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 284, 370, 53, 20, 17, 7, 5, 17, 19, 20, 29, 336, 44, 0, 0]
+    line "opencode-loop-recover" [74, 228, 63, 19, 16, 52, 6, 10, 11, 10, 43, 41, 47, 187, 100, 151, 155, 105, 106, 279, 93, 4, 15, 8, 7, 30, 2, 6, 0, 0]
+    line "oc-market-quail-zephyr-72a0" [407, 22, 354, 39, 14, 15, 7, 40, 10, 8, 505, 43, 12, 11, 6, 5, 5, 9, 10, 3, 3, 8, 4, 6, 12, 14, 6, 11, 0, 0]
+    line "awesome-opencode-market" [0, 0, 280, 17, 9, 17, 22, 4, 1, 7, 164, 21, 10, 15, 10, 7, 8, 11, 9, 3, 3, 10, 5, 7, 6, 4, 11, 9, 0, 0]
+    line "surfbird" [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 267, 412, 16, 19, 15, 8, 6, 10, 11, 11, 6, 3, 4, 7, 19, 9, 10, 0, 0]
+    line "surfbird-mcp" [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 276, 408, 28, 23, 18, 10, 9, 18, 13, 10, 10, 12, 8, 6, 27, 9, 15, 0, 0]
+    line "dsh-control-surfbird-for-kitesurf" [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1209, 39, 186, 53, 38, 27, 13, 27, 10, 17, 13, 16, 42, 12, 22, 0, 0]
+    line "opencode-control-surfbird-for-kitesurf" [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 310, 387, 173, 34, 30, 13, 4, 14, 5, 10, 5, 8, 13, 1, 6, 0, 0]
+    line "pi-control-surfbird-for-kitesurf" [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 238, 144, 25, 24, 9, 5, 2, 9, 8, 7, 3, 16, 4, 5, 0, 0]
+    line "awesome-skill-market" [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 642, 392, 377, 52, 90, 29, 20, 0, 0]
 ```
 
-### Daily — 2026-12
+### Daily — last 30 days
 
-| Package | **2026-12-01** |
-| --- | ---: |
-| `dsh-loop-recover` | 0/0 |
-| `dsh-rss-news-daily` | 0/3 |
-| `dsh-rss-news-flash-kuaixun` | 0/1 |
-| `dsh-rss-news-browser-fetch` | 0/0 |
-| `opencode-loop-recover` | 0/0 |
-| `oc-market-quail-zephyr-72a0` | 0/0 |
-| `awesome-opencode-market` | 0/0 |
-| `surfbird` | 0/0 |
-| `surfbird-mcp` | 0/0 |
-| `dsh-control-surfbird-for-kitesurf` | 0/0 |
-| `opencode-control-surfbird-for-kitesurf` | 0/0 |
-| `pi-control-surfbird-for-kitesurf` | 0/0 |
-| `awesome-skill-market` | 0/0 |
-| **Total** | 0/4 |
-| Est. real | 0 |
+| Package | **2026-12-01** | 2026-11-30 | 2026-11-29 | 2026-11-28 | 2026-11-27 | 2026-11-26 | 2026-11-25 | 2026-11-24 | 2026-11-23 | 2026-11-22 | 2026-11-21 | 2026-11-20 | 2026-11-19 | 2026-11-18 | 2026-11-17 | 2026-11-16 | 2026-11-15 | 2026-11-14 | 2026-11-13 | 2026-11-12 | 2026-11-11 | 2026-11-10 | 2026-11-09 | 2026-11-08 | 2026-11-07 | 2026-11-06 | 2026-11-05 | 2026-11-04 | 2026-11-03 | 2026-11-02 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| `dsh-loop-recover` | 0/0 | 0/3 | 47/6 | 57/4 | 52/7 | 46/4 | 45/2 | 72/3 | 39/3 | 63/2 | 51/4 | 53/2 | 48/3 | 46/3 | 69/9 | 59/8 | 53/6 | 67/15 | 214/15 | 66/4 | 54/8 | 42/4 | 27/2 | 56/5 | 66/16 | 88/28 | 329/10 | 99/4 | 39/1 | 46/9 |
+| `dsh-rss-news-daily` | 0/3 | 0/11 | 89/42 | 370/23 | 120/4 | 64/9 | 80/5 | 87/4 | 52/6 | 71/35 | 91/1 | 96/33 | 113/47 | 257/31 | 266/32 | 212/76 | 84/9 | 271/26 | 258/42 | 283/20 | 91/6 | 70/11 | 403/18 | 224/20 | 61/28 | 70/17 | 361/16 | 237/15 | 359/37 | 209/4 |
+| `dsh-rss-news-flash-kuaixun` | 0/1 | 0/4 | 30/3 | 12/0 | 36/0 | 14/1 | 24/2 | 24/3 | 11/0 | 9/7 | 19/0 | 21/6 | 50/9 | 347/21 | 279/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 |
+| `dsh-rss-news-browser-fetch` | 0/0 | 0/0 | 44/2 | 336/18 | 29/0 | 20/0 | 19/0 | 17/0 | 5/0 | 7/2 | 17/0 | 20/6 | 53/8 | 370/34 | 284/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 |
+| `opencode-loop-recover` | 0/0 | 0/0 | 6/1 | 2/0 | 30/0 | 7/0 | 8/0 | 15/0 | 4/0 | 93/0 | 279/0 | 106/0 | 105/0 | 155/1 | 151/0 | 100/7 | 187/33 | 47/0 | 41/0 | 43/0 | 10/2 | 11/1 | 10/0 | 6/0 | 52/0 | 16/0 | 19/1 | 63/11 | 228/11 | 74/0 |
+| `oc-market-quail-zephyr-72a0` | 0/0 | 0/0 | 11/1 | 6/0 | 14/0 | 12/0 | 6/0 | 4/0 | 8/0 | 3/0 | 3/1 | 10/0 | 9/0 | 5/1 | 5/0 | 6/0 | 11/0 | 12/0 | 43/10 | 505/26 | 8/0 | 10/0 | 40/0 | 7/0 | 15/0 | 14/5 | 39/6 | 354/9 | 22/0 | 407/21 |
+| `awesome-opencode-market` | 0/0 | 0/0 | 9/1 | 11/1 | 4/0 | 6/2 | 7/0 | 5/1 | 10/1 | 3/1 | 3/1 | 9/0 | 11/1 | 8/1 | 7/1 | 10/0 | 15/0 | 10/0 | 21/5 | 164/5 | 7/0 | 1/0 | 4/0 | 22/0 | 17/0 | 9/4 | 17/0 | 280/10 | 0/0 | 0/0 |
+| `surfbird` | 0/0 | 0/0 | 10/0 | 9/1 | 19/0 | 7/0 | 4/0 | 3/0 | 6/0 | 11/1 | 11/0 | 10/0 | 6/0 | 8/1 | 15/0 | 19/0 | 16/4 | 412/36 | 267/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 |
+| `surfbird-mcp` | 0/0 | 0/0 | 15/1 | 9/0 | 27/0 | 6/0 | 8/0 | 12/0 | 10/0 | 10/0 | 13/0 | 18/0 | 9/0 | 10/1 | 18/0 | 23/0 | 28/4 | 408/35 | 276/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 |
+| `dsh-control-surfbird-for-kitesurf` | 0/0 | 0/0 | 22/0 | 12/0 | 42/0 | 16/0 | 13/0 | 17/0 | 10/0 | 27/0 | 13/1 | 27/0 | 38/8 | 53/3 | 186/5 | 39/10 | 1,209/72 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 |
+| `opencode-control-surfbird-for-kitesurf` | 0/0 | 0/1 | 6/1 | 1/0 | 13/0 | 8/0 | 5/0 | 10/0 | 5/0 | 14/0 | 4/0 | 13/0 | 30/1 | 34/3 | 173/8 | 387/20 | 310/13 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 |
+| `pi-control-surfbird-for-kitesurf` | 0/0 | 0/0 | 5/1 | 4/0 | 16/0 | 3/0 | 7/0 | 8/0 | 9/0 | 2/0 | 5/0 | 9/0 | 24/1 | 25/17 | 144/13 | 238/45 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 |
+| `awesome-skill-market` | 0/0 | 0/0 | 20/0 | 29/3 | 90/8 | 52/12 | 377/26 | 392/76 | 642/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 |
+| **Total** | 0/4 | 0/19 | 314/59 | 858/50 | 492/19 | 261/28 | 603/35 | 666/87 | 811/10 | 313/48 | 509/8 | 392/47 | 496/78 | 1,318/117 | 1,597/68 | 1,093/166 | 1,913/141 | 1,227/112 | 1,120/72 | 1,061/55 | 170/16 | 134/16 | 484/20 | 315/25 | 211/44 | 197/54 | 765/33 | 1,033/49 | 648/49 | 736/34 |
+| Est. real | 0 | 0 | 314 | 258 | 492 | 261 | 303 | 366 | 169 | 313 | 509 | 392 | 496 | 568 | 440 | 405 | 413 | 477 | 277 | 311 | 170 | 134 | 184 | 165 | 211 | 197 | 165 | 303 | 198 | 179 |
 
 ## Docker Hub pulls
 
-| Image | All-time pulls | 2026-12 est. | Today | Trend |
+| Image | All-time pulls | 30d est. | Today | Trend |
 | --- | ---: | ---: | ---: | ---: |
-| `terry2010/surfbird` | 1,546 | 38 | 38 | █ |
+| `terry2010/surfbird` | 1,546 | 1,546 | 38 | ▁▁▁▁▁▁▁▁▁▁▁██▂▁▁▁▁▆▁▂▁▁▄▁▂▇▂▂▂ |
 
 > Docker Hub only exposes a cumulative `pull_count` — daily figures are diffs between once-a-day snapshots, so they lag ~1 day. `≈` marks days inside a missed-run gap or a new repo’s pre-tracking baseline (delta spread evenly). Same bot-wave caveat as npm: new tags get pulled by image scanners.
 
-### Daily pulls — 2026-12
+### Daily pulls — last 30 days
 
-| Image | **2026-12-01** |
-| --- | ---: |
-| `terry2010/surfbird` | 38 |
-| **Total** | 38 |
+| Image | **2026-12-01** | 2026-11-30 | 2026-11-29 | 2026-11-28 | 2026-11-27 | 2026-11-26 | 2026-11-25 | 2026-11-24 | 2026-11-23 | 2026-11-22 | 2026-11-21 | 2026-11-20 | 2026-11-19 | 2026-11-18 | 2026-11-17 | 2026-11-16 | 2026-11-15 | 2026-11-14 | 2026-11-13 | 2026-11-12 | 2026-11-11 | 2026-11-10 | 2026-11-09 | 2026-11-08 | 2026-11-07 | 2026-11-06 | 2026-11-05 | 2026-11-04 | 2026-11-03 | 2026-11-02 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| `terry2010/surfbird` | 38 | 58 | 57 | 236 | 39 | 16 | 128 | 20 | 14 | 49 | 16 | 183 | 1 | 4 | 12 | 29 | 67 | ≈289 | ≈290 | — | — | — | — | — | — | — | — | — | — | — |
+| **Total** | 38 | 58 | 57 | 236 | 39 | 16 | 128 | 20 | 14 | 49 | 16 | 183 | 1 | 4 | 12 | 29 | 67 | 289 | 290 | — | — | — | — | — | — | — | — | — | — | — |
 
 ## Monthly history
 
