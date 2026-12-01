@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "fetchedAt": "2026-12-01T06:50:34.506Z",
+  "fetchedAt": "2026-12-01T08:09:37.344Z",
   "packages": {
     "dsh-loop-recover": {
       "2026-12-01": 0
@@ -45,7 +45,7 @@
   "mirror": {
     "dsh-loop-recover": {},
     "dsh-rss-news-daily": {
-      "2026-12-01": 2
+      "2026-12-01": 3
     },
     "dsh-rss-news-flash-kuaixun": {
       "2026-12-01": 1

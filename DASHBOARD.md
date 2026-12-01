@@ -4,7 +4,7 @@ Daily download counts for watched npm packages, fetched daily at 16:10 UTC (00:1
 Days roll over at midnight Beijing time (UTC+8); npm per-day counts are UTC-day buckets, so the "today" row may stay 0 until the UTC day starts.
 Download cells show `npm/npmmirror` — official registry.npmjs.org on the left, China mirror registry.npmmirror.com (taobao source) on the right; `—` means that source has no data. Charts, Avg/day, Peak, Trend and Est. real use npm counts only.
 
-_Last updated: 2026-12-01 06:50 UTC_
+_Last updated: 2026-12-01 08:09 UTC_
 
 ## Watched packages
 
@@ -27,7 +27,7 @@ _Last updated: 2026-12-01 06:50 UTC_
 | Package | Total | Est. real | Avg/day | Peak | Today | Trend |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | `dsh-loop-recover` | 0/0 | 0 | 0.0 | 0 ·  | 0/0 | ▁ |
-| `dsh-rss-news-daily` | 0/2 | 0 | 0.0 | 0 ·  | 0/2 | ▁ |
+| `dsh-rss-news-daily` | 0/3 | 0 | 0.0 | 0 ·  | 0/3 | ▁ |
 | `dsh-rss-news-flash-kuaixun` | 0/1 | 0 | 0.0 | 0 ·  | 0/1 | ▁ |
 | `dsh-rss-news-browser-fetch` | 0/0 | 0 | 0.0 | 0 ·  | 0/0 | ▁ |
 | `opencode-loop-recover` | 0/0 | 0 | 0.0 | 0 ·  | 0/0 | ▁ |
@@ -68,7 +68,7 @@ xychart-beta
 | Package | **2026-12-01** |
 | --- | ---: |
 | `dsh-loop-recover` | 0/0 |
-| `dsh-rss-news-daily` | 0/2 |
+| `dsh-rss-news-daily` | 0/3 |
 | `dsh-rss-news-flash-kuaixun` | 0/1 |
 | `dsh-rss-news-browser-fetch` | 0/0 |
 | `opencode-loop-recover` | 0/0 |
@@ -80,7 +80,7 @@ xychart-beta
 | `opencode-control-surfbird-for-kitesurf` | 0/0 |
 | `pi-control-surfbird-for-kitesurf` | 0/0 |
 | `awesome-skill-market` | 0/0 |
-| **Total** | 0/3 |
+| **Total** | 0/4 |
 | Est. real | 0 |
 
 ## Docker Hub pulls
@@ -104,7 +104,7 @@ xychart-beta
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 2026-10 | 1,453/117 | 2,214/119 | 0/0 | 0/0 | 767/33 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 4,434/269 | 487 |
 | 2026-11 | 2,036/191 | 5,007/648 | 876/56 | 1,221/70 | 1,973/83 | 1,589/80 | 670/35 | 833/43 | 900/41 | 1,724/99 | 1,013/47 | 499/77 | 1,602/125 | 19,943/1,595 | 8,876 |
-| 2026-12 (MTD) | 0/0 | 0/2 | 0/1 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/3 | 0 |
+| 2026-12 (MTD) | 0/0 | 0/3 | 0/1 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/0 | 0/4 | 0 |
 
 <details>
 <summary>Daily downloads — 2026-11</summary>
