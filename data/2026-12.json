@@ -1,25 +1,55 @@
 {
   "month": "2026-12",
-  "fetchedAt": "2026-11-30T21:52:21.827Z",
+  "fetchedAt": "2026-12-01T06:50:34.506Z",
   "packages": {
-    "dsh-loop-recover": {},
-    "dsh-rss-news-daily": {},
-    "dsh-rss-news-flash-kuaixun": {},
-    "dsh-rss-news-browser-fetch": {},
-    "opencode-loop-recover": {},
-    "oc-market-quail-zephyr-72a0": {},
-    "awesome-opencode-market": {},
-    "surfbird": {},
-    "surfbird-mcp": {},
-    "dsh-control-surfbird-for-kitesurf": {},
-    "opencode-control-surfbird-for-kitesurf": {},
-    "pi-control-surfbird-for-kitesurf": {},
-    "awesome-skill-market": {}
+    "dsh-loop-recover": {
+      "2026-12-01": 0
+    },
+    "dsh-rss-news-daily": {
+      "2026-12-01": 0
+    },
+    "dsh-rss-news-flash-kuaixun": {
+      "2026-12-01": 0
+    },
+    "dsh-rss-news-browser-fetch": {
+      "2026-12-01": 0
+    },
+    "opencode-loop-recover": {
+      "2026-12-01": 0
+    },
+    "oc-market-quail-zephyr-72a0": {
+      "2026-12-01": 0
+    },
+    "awesome-opencode-market": {
+      "2026-12-01": 0
+    },
+    "surfbird": {
+      "2026-12-01": 0
+    },
+    "surfbird-mcp": {
+      "2026-12-01": 0
+    },
+    "dsh-control-surfbird-for-kitesurf": {
+      "2026-12-01": 0
+    },
+    "opencode-control-surfbird-for-kitesurf": {
+      "2026-12-01": 0
+    },
+    "pi-control-surfbird-for-kitesurf": {
+      "2026-12-01": 0
+    },
+    "awesome-skill-market": {
+      "2026-12-01": 0
+    }
   },
   "mirror": {
     "dsh-loop-recover": {},
-    "dsh-rss-news-daily": {},
-    "dsh-rss-news-flash-kuaixun": {},
+    "dsh-rss-news-daily": {
+      "2026-12-01": 2
+    },
+    "dsh-rss-news-flash-kuaixun": {
+      "2026-12-01": 1
+    },
     "dsh-rss-news-browser-fetch": {},
     "opencode-loop-recover": {},
     "oc-market-quail-zephyr-72a0": {},
@@ -33,7 +63,7 @@
   },
   "docker": {
     "terry2010/surfbird": {
-      "2026-12-01": 1537
+      "2026-12-01": 1546
     }
   },
   "dockerMeta": {
