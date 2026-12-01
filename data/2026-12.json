@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "fetchedAt": "2026-12-01T08:09:37.344Z",
+  "fetchedAt": "2026-12-01T20:22:14.292Z",
   "packages": {
     "dsh-loop-recover": {
       "2026-12-01": 0
@@ -43,12 +43,14 @@
     }
   },
   "mirror": {
-    "dsh-loop-recover": {},
+    "dsh-loop-recover": {
+      "2026-12-01": 4
+    },
     "dsh-rss-news-daily": {
-      "2026-12-01": 3
+      "2026-12-01": 18
     },
     "dsh-rss-news-flash-kuaixun": {
-      "2026-12-01": 1
+      "2026-12-01": 9
     },
     "dsh-rss-news-browser-fetch": {},
     "opencode-loop-recover": {},
@@ -63,7 +65,8 @@
   },
   "docker": {
     "terry2010/surfbird": {
-      "2026-12-01": 1546
+      "2026-12-01": 1546,
+      "2026-12-02": 1637
     }
   },
   "dockerMeta": {
