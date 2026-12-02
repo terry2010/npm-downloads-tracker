@@ -1,45 +1,58 @@
 {
   "month": "2026-12",
-  "fetchedAt": "2026-12-01T20:22:14.292Z",
+  "fetchedAt": "2026-12-02T13:51:15.674Z",
   "packages": {
     "dsh-loop-recover": {
-      "2026-12-01": 0
+      "2026-12-01": 31,
+      "2026-12-02": 0
     },
     "dsh-rss-news-daily": {
-      "2026-12-01": 0
+      "2026-12-01": 276,
+      "2026-12-02": 0
     },
     "dsh-rss-news-flash-kuaixun": {
-      "2026-12-01": 0
+      "2026-12-01": 191,
+      "2026-12-02": 0
     },
     "dsh-rss-news-browser-fetch": {
-      "2026-12-01": 0
+      "2026-12-01": 46,
+      "2026-12-02": 0
     },
     "opencode-loop-recover": {
-      "2026-12-01": 0
+      "2026-12-01": 23,
+      "2026-12-02": 0
     },
     "oc-market-quail-zephyr-72a0": {
-      "2026-12-01": 0
+      "2026-12-01": 24,
+      "2026-12-02": 0
     },
     "awesome-opencode-market": {
-      "2026-12-01": 0
+      "2026-12-01": 26,
+      "2026-12-02": 0
     },
     "surfbird": {
-      "2026-12-01": 0
+      "2026-12-01": 7,
+      "2026-12-02": 0
     },
     "surfbird-mcp": {
-      "2026-12-01": 0
+      "2026-12-01": 14,
+      "2026-12-02": 0
     },
     "dsh-control-surfbird-for-kitesurf": {
-      "2026-12-01": 0
+      "2026-12-01": 11,
+      "2026-12-02": 0
     },
     "opencode-control-surfbird-for-kitesurf": {
-      "2026-12-01": 0
+      "2026-12-01": 15,
+      "2026-12-02": 0
     },
     "pi-control-surfbird-for-kitesurf": {
-      "2026-12-01": 0
+      "2026-12-01": 2,
+      "2026-12-02": 0
     },
     "awesome-skill-market": {
-      "2026-12-01": 0
+      "2026-12-01": 32,
+      "2026-12-02": 0
     }
   },
   "mirror": {
@@ -47,15 +60,19 @@
       "2026-12-01": 4
     },
     "dsh-rss-news-daily": {
-      "2026-12-01": 18
+      "2026-12-01": 18,
+      "2026-12-02": 45
     },
     "dsh-rss-news-flash-kuaixun": {
-      "2026-12-01": 9
+      "2026-12-01": 9,
+      "2026-12-02": 10
     },
     "dsh-rss-news-browser-fetch": {},
     "opencode-loop-recover": {},
     "oc-market-quail-zephyr-72a0": {},
-    "awesome-opencode-market": {},
+    "awesome-opencode-market": {
+      "2026-12-02": 1
+    },
     "surfbird": {},
     "surfbird-mcp": {},
     "dsh-control-surfbird-for-kitesurf": {},
@@ -66,7 +83,7 @@
   "docker": {
     "terry2010/surfbird": {
       "2026-12-01": 1546,
-      "2026-12-02": 1637
+      "2026-12-02": 1704
     }
   },
   "dockerMeta": {
