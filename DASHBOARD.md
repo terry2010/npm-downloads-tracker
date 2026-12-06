@@ -5,7 +5,7 @@ Days roll over at midnight Beijing time (UTC+8); npm per-day counts are UTC-day 
 Download cells show `npm/npmmirror` — official registry.npmjs.org on the left, China mirror registry.npmmirror.com (taobao source) on the right; `—` means that source has no data. Charts, Avg/day, Peak, Trend and Est. real use npm counts only.
 The main view is a rolling 30-day window across month boundaries; month-to-date and earlier months remain in Monthly history below.
 
-_Last updated: 2026-12-06 18:28 UTC_
+_Last updated: 2026-12-06 22:46 UTC_
 
 ## Watched packages
 
@@ -88,7 +88,7 @@ xychart-beta
 
 | Image | All-time pulls | 30d est. | Today | Trend |
 | --- | ---: | ---: | ---: | ---: |
-| `terry2010/surfbird` | 1,888 | 1,888 | 11 | ▁▁▁▁▁██▂▁▁▁▁▆▁▂▁▁▄▁▂▇▂▂▂▅▁▁▃▃▁ |
+| `terry2010/surfbird` | 1,889 | 1,889 | 12 | ▁▁▁▁▁██▂▁▁▁▁▆▁▂▁▁▄▁▂▇▂▂▂▅▁▁▃▃▁ |
 
 > Docker Hub only exposes a cumulative `pull_count` — daily figures are diffs between once-a-day snapshots, so they lag ~1 day. `≈` marks days inside a missed-run gap or a new repo’s pre-tracking baseline (delta spread evenly). Same bot-wave caveat as npm: new tags get pulled by image scanners.
 
@@ -96,8 +96,8 @@ xychart-beta
 
 | Image | **2026-12-07** | 2026-12-06 | 2026-12-05 | 2026-12-04 | 2026-12-03 | 2026-12-02 | 2026-12-01 | 2026-11-30 | 2026-11-29 | 2026-11-28 | 2026-11-27 | 2026-11-26 | 2026-11-25 | 2026-11-24 | 2026-11-23 | 2026-11-22 | 2026-11-21 | 2026-11-20 | 2026-11-19 | 2026-11-18 | 2026-11-17 | 2026-11-16 | 2026-11-15 | 2026-11-14 | 2026-11-13 | 2026-11-12 | 2026-11-11 | 2026-11-10 | 2026-11-09 | 2026-11-08 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `terry2010/surfbird` | 11 | 84 | 77 | ≈6 | ≈6 | 158 | 38 | 58 | 57 | 236 | 39 | 16 | 128 | 20 | 14 | 49 | 16 | 183 | 1 | 4 | 12 | 29 | 67 | ≈289 | ≈290 | — | — | — | — | — |
-| **Total** | 11 | 84 | 77 | 6 | 6 | 158 | 38 | 58 | 57 | 236 | 39 | 16 | 128 | 20 | 14 | 49 | 16 | 183 | 1 | 4 | 12 | 29 | 67 | 289 | 290 | — | — | — | — | — |
+| `terry2010/surfbird` | 12 | 84 | 77 | ≈6 | ≈6 | 158 | 38 | 58 | 57 | 236 | 39 | 16 | 128 | 20 | 14 | 49 | 16 | 183 | 1 | 4 | 12 | 29 | 67 | ≈289 | ≈290 | — | — | — | — | — |
+| **Total** | 12 | 84 | 77 | 6 | 6 | 158 | 38 | 58 | 57 | 236 | 39 | 16 | 128 | 20 | 14 | 49 | 16 | 183 | 1 | 4 | 12 | 29 | 67 | 289 | 290 | — | — | — | — | — |
 
 ## Monthly history
 
