@@ -1,5 +1,13 @@
 {
   "npm": [
+    "kilo-free-search",
+    "free-mcp-search",
+    "free-web-search",
+    "free-search-cli",
+    "free-search",
+    "pi-free-search",
+    "opencode-free-search",
+    "free-search-core",
     "dsh-loop-recover",
     "dsh-rss-news-daily",
     "dsh-rss-news-flash-kuaixun",
