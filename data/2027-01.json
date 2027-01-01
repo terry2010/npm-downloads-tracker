@@ -1,6 +1,6 @@
 {
   "month": "2027-01",
-  "fetchedAt": "2027-01-01T01:49:40.408Z",
+  "fetchedAt": "2027-01-01T22:13:56.220Z",
   "packages": {
     "kilo-free-search": {
       "2027-01-01": 0
@@ -71,41 +71,45 @@
       "2027-01-01": 4
     },
     "free-mcp-search": {
-      "2027-01-01": 5
+      "2027-01-01": 9
     },
     "free-web-search": {
-      "2027-01-01": 3
+      "2027-01-01": 4
     },
     "free-search-cli": {
       "2027-01-01": 3
     },
     "free-search": {
-      "2027-01-01": 7
+      "2027-01-01": 8
     },
     "pi-free-search": {
-      "2027-01-01": 1
+      "2027-01-01": 2
     },
     "opencode-free-search": {
       "2027-01-01": 1
     },
     "free-search-core": {
-      "2027-01-01": 4
+      "2027-01-01": 8
     },
-    "dsh-loop-recover": {},
+    "dsh-loop-recover": {
+      "2027-01-01": 2
+    },
     "dsh-rss-news-daily": {
-      "2027-01-01": 1
+      "2027-01-01": 7
     },
     "dsh-rss-news-flash-kuaixun": {
-      "2027-01-01": 1
+      "2027-01-01": 3
     },
     "dsh-rss-news-browser-fetch": {},
     "opencode-loop-recover": {
-      "2027-01-01": 1
+      "2027-01-01": 3
     },
     "oc-market-quail-zephyr-72a0": {
       "2027-01-01": 1
     },
-    "awesome-opencode-market": {},
+    "awesome-opencode-market": {
+      "2027-01-01": 2
+    },
     "surfbird": {},
     "surfbird-mcp": {},
     "dsh-control-surfbird-for-kitesurf": {},
@@ -117,7 +121,8 @@
   },
   "docker": {
     "terry2010/surfbird": {
-      "2027-01-01": 2660
+      "2027-01-01": 2660,
+      "2027-01-02": 2686
     }
   },
   "dockerMeta": {
