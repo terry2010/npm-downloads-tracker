@@ -1,49 +1,117 @@
 {
   "month": "2027-01",
-  "fetchedAt": "2026-12-31T21:51:44.452Z",
+  "fetchedAt": "2027-01-01T01:49:40.408Z",
   "packages": {
-    "kilo-free-search": {},
-    "free-mcp-search": {},
-    "free-web-search": {},
-    "free-search-cli": {},
-    "free-search": {},
-    "pi-free-search": {},
-    "opencode-free-search": {},
-    "free-search-core": {},
-    "dsh-loop-recover": {},
-    "dsh-rss-news-daily": {},
-    "dsh-rss-news-flash-kuaixun": {},
-    "dsh-rss-news-browser-fetch": {},
-    "opencode-loop-recover": {},
-    "oc-market-quail-zephyr-72a0": {},
-    "awesome-opencode-market": {},
-    "surfbird": {},
-    "surfbird-mcp": {},
-    "dsh-control-surfbird-for-kitesurf": {},
-    "opencode-control-surfbird-for-kitesurf": {},
-    "pi-control-surfbird-for-kitesurf": {},
-    "awesome-skill-market": {}
+    "kilo-free-search": {
+      "2027-01-01": 0
+    },
+    "free-mcp-search": {
+      "2027-01-01": 0
+    },
+    "free-web-search": {
+      "2027-01-01": 0
+    },
+    "free-search-cli": {
+      "2027-01-01": 0
+    },
+    "free-search": {
+      "2027-01-01": 0
+    },
+    "pi-free-search": {
+      "2027-01-01": 0
+    },
+    "opencode-free-search": {
+      "2027-01-01": 0
+    },
+    "free-search-core": {
+      "2027-01-01": 0
+    },
+    "dsh-loop-recover": {
+      "2027-01-01": 0
+    },
+    "dsh-rss-news-daily": {
+      "2027-01-01": 0
+    },
+    "dsh-rss-news-flash-kuaixun": {
+      "2027-01-01": 0
+    },
+    "dsh-rss-news-browser-fetch": {
+      "2027-01-01": 0
+    },
+    "opencode-loop-recover": {
+      "2027-01-01": 0
+    },
+    "oc-market-quail-zephyr-72a0": {
+      "2027-01-01": 0
+    },
+    "awesome-opencode-market": {
+      "2027-01-01": 0
+    },
+    "surfbird": {
+      "2027-01-01": 0
+    },
+    "surfbird-mcp": {
+      "2027-01-01": 0
+    },
+    "dsh-control-surfbird-for-kitesurf": {
+      "2027-01-01": 0
+    },
+    "opencode-control-surfbird-for-kitesurf": {
+      "2027-01-01": 0
+    },
+    "pi-control-surfbird-for-kitesurf": {
+      "2027-01-01": 0
+    },
+    "awesome-skill-market": {
+      "2027-01-01": 0
+    }
   },
   "mirror": {
-    "kilo-free-search": {},
-    "free-mcp-search": {},
-    "free-web-search": {},
-    "free-search-cli": {},
-    "free-search": {},
-    "pi-free-search": {},
-    "opencode-free-search": {},
-    "free-search-core": {},
+    "kilo-free-search": {
+      "2027-01-01": 4
+    },
+    "free-mcp-search": {
+      "2027-01-01": 5
+    },
+    "free-web-search": {
+      "2027-01-01": 3
+    },
+    "free-search-cli": {
+      "2027-01-01": 3
+    },
+    "free-search": {
+      "2027-01-01": 7
+    },
+    "pi-free-search": {
+      "2027-01-01": 1
+    },
+    "opencode-free-search": {
+      "2027-01-01": 1
+    },
+    "free-search-core": {
+      "2027-01-01": 4
+    },
     "dsh-loop-recover": {},
-    "dsh-rss-news-daily": {},
-    "dsh-rss-news-flash-kuaixun": {},
+    "dsh-rss-news-daily": {
+      "2027-01-01": 1
+    },
+    "dsh-rss-news-flash-kuaixun": {
+      "2027-01-01": 1
+    },
     "dsh-rss-news-browser-fetch": {},
-    "opencode-loop-recover": {},
-    "oc-market-quail-zephyr-72a0": {},
+    "opencode-loop-recover": {
+      "2027-01-01": 1
+    },
+    "oc-market-quail-zephyr-72a0": {
+      "2027-01-01": 1
+    },
     "awesome-opencode-market": {},
     "surfbird": {},
     "surfbird-mcp": {},
     "dsh-control-surfbird-for-kitesurf": {},
-    "opencode-control-surfbird-for-kitesurf": {},
+    "opencode-control-surfbird-for-kitesurf": {
+      "2027-01-01": 4
+    },
     "pi-control-surfbird-for-kitesurf": {},
     "awesome-skill-market": {}
   },
